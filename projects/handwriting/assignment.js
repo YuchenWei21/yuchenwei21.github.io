@@ -1,9 +1,9 @@
 // "Complete an assignment": open a worksheet, find where to write, get the answers, and write them by hand.
-import { $, choice, download, OFFLINE, openPhoto, pixels, python, release, setFile, show, site, siteFile, working } from "./core.js?v=bb268e07700c";
-import { currentStyle } from "./handwriting.js?v=bb268e07700c";
-import * as ai from "./ai.js?v=bb268e07700c";
-import { details } from "./profile.js?v=bb268e07700c";
-import { wrongSums } from "./arithmetic.js?v=bb268e07700c";
+import { $, choice, download, OFFLINE, openPhoto, pixels, python, release, setFile, show, site, siteFile, working } from "./core.js?v=8e881a66e3a9";
+import { currentStyle } from "./handwriting.js?v=8e881a66e3a9";
+import * as ai from "./ai.js?v=8e881a66e3a9";
+import { details } from "./profile.js?v=8e881a66e3a9";
+import { wrongSums } from "./arithmetic.js?v=8e881a66e3a9";
 
 const PDFJS = "https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/";
 const TESSERACT = "https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.esm.min.js"; // reads photos; ~5 MB, only then

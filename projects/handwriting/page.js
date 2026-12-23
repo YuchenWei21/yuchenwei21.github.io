@@ -1,13 +1,13 @@
 // The menu, the home page and "Write a page".
-import { $, download, python, release, setFile, show, site, working } from "./core.js?v=bb268e07700c";
-import "./drop.js?v=bb268e07700c";
-import "./profile.js?v=bb268e07700c";
-import { currentStyle, isOwn, onStyleChange, start } from "./handwriting.js?v=bb268e07700c";
-import "./assignment.js?v=bb268e07700c";
-import "./continue.js?v=bb268e07700c";
-import "./check.js?v=bb268e07700c";
-import { openMap } from "./explore.js?v=bb268e07700c";
-import { openTests } from "./tests.js?v=bb268e07700c";
+import { $, download, python, release, setFile, show, site, working } from "./core.js?v=8e881a66e3a9";
+import "./drop.js?v=8e881a66e3a9";
+import "./profile.js?v=8e881a66e3a9";
+import { currentStyle, isOwn, onStyleChange, start } from "./handwriting.js?v=8e881a66e3a9";
+import "./assignment.js?v=8e881a66e3a9";
+import "./continue.js?v=8e881a66e3a9";
+import "./check.js?v=8e881a66e3a9";
+import { openMap } from "./explore.js?v=8e881a66e3a9";
+import { openTests } from "./tests.js?v=8e881a66e3a9";
 
 // ---------------------------------------------------------------- menu: one view at a time, by address (#write)
 const views = [...document.querySelectorAll("[data-view]")];

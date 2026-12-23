@@ -23,6 +23,11 @@ window.CONTENT = {
       ],
     },
   ],
+  awards: [
+    { name: "AIME", result: "2x Qualifier" },
+    { name: "USACO", result: "Gold" },
+    { name: "USAAIO", result: "Round 2 Bronze" },
+  ],
   // One "paragraph", per line. While this is empty, the About section and its menu link are hidden.
   about: [
   ],

@@ -18,11 +18,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="vendor/maplibre-gl.css?v=70903e47e9">
   <link rel="stylesheet" href="css/app.css?v=70903e47e9">
+<style>.site-back{display:grid;place-items:center;color:inherit;text-decoration:none}.site-back svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.site-back{position:fixed;top:12px;left:calc(var(--side-w) + 24px);z-index:4;width:38px;height:38px;border-radius:12px;color:var(--text-2)}.site-back:hover{color:var(--text);background:var(--raise-2)}#continents{left:calc(var(--side-w) + 70px);max-width:calc(100vw - var(--side-w) - 82px);overflow-x:auto;scrollbar-width:none}#continents button{flex:none}@media(max-width:760px){.site-back{top:8px;left:8px}#continents{left:54px;max-width:none}}</style>
 </head>
 <body class="mode-world booting">
   <noscript><p style="position:fixed;inset:0;display:grid;place-items:center;margin:0;padding:24px;text-align:center;color:#e9eef7;font:15px sans-serif">Tennis World Map is an interactive map and needs JavaScript to run.</p></noscript>
   <div id="map" role="application" aria-label="World map of professional tennis tournaments"></div>
   <div class="vignette" aria-hidden="true"></div>
+  <a class="site-back panel" href="../../index.html" aria-label="Back to the main website" title="Back to the main website"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></a>
 
   <aside id="sidebar" class="panel" aria-label="Tournaments"></aside>
   <button id="sheet-toggle" type="button" aria-label="Show or hide the tournament list" aria-expanded="true"></button>

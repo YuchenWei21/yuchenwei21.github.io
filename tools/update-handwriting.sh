@@ -30,3 +30,4 @@ fi
 mkdir -p "$out"
 rsync -a --delete "$tmp/build/dist/website/" "$out/"
 echo "Updated $out"
+python3 "$site/tools/add-back-arrow.py"

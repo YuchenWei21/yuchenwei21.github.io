@@ -1,4 +1,4 @@
-import { wrongSums } from "./arithmetic.js?v=bb268e07700c";
+import { wrongSums } from "./arithmetic.js?v=8e881a66e3a9";
 
 // Drafting answers with a vision model that runs on the visitor's own computer, through Ollama.
 export const OLLAMA = "http://localhost:11434";

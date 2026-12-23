@@ -28,6 +28,7 @@ $('#papers').append(...D.research.map(r => {
   side.append(el('p', r.about), authors, el('p', r.venue, { className: 'venue' }), links);
   paper.append(el('h3', r.title), side); return paper;
 }));
+$('#awardList').append(...D.awards.map(a => { const li = el('li'); li.append(el('h3', a.name), el('p', a.result)); return li }));
 $('#aboutText').append(...D.about.map(t => el('p', t)));
 if (!D.about.length) document.querySelectorAll('#about, nav a[href="#about"]').forEach(n => n.remove());
 $('#links').append(...D.links.map(l => { const li = el('li'), a = linkOr('span', l.url); a.textContent = l.label; li.append(a); return li }));

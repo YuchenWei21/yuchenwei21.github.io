@@ -2,8 +2,8 @@
 // pen: ink, width, size and joining. Kept in this browser's localStorage only. Changing any of these anywhere on the
 // site changes the profile in use, so it always holds the last choices. Several profiles share a computer
 // (a family, or one person with a neat and a quick hand).
-import { $, show, site } from "./core.js?v=bb268e07700c";
-import { choose, currentStyle, fillMenu, imageOf, listedStyles, onStyleChange, styleChoices } from "./handwriting.js?v=bb268e07700c";
+import { $, show, site } from "./core.js?v=8e881a66e3a9";
+import { choose, currentStyle, fillMenu, imageOf, listedStyles, onStyleChange, styleChoices } from "./handwriting.js?v=8e881a66e3a9";
 
 const KEY = "text-to-handwriting.profiles";
 const BLANK = { label: "Me", name: "", style: "", ink: "blue", pen: "", size: 1, joined: "auto" };

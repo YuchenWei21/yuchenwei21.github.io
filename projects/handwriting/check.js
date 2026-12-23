@@ -1,5 +1,5 @@
 // "Was it made here?": look for the hidden mark in a page.
-import { $, openPhoto, pixels, python, show, working } from "./core.js?v=bb268e07700c";
+import { $, openPhoto, pixels, python, show, working } from "./core.js?v=8e881a66e3a9";
 
 const oneIn = (rarity) => {
   const n = 1 / rarity;

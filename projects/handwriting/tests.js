@@ -1,8 +1,8 @@
 // "Test photos": real people's handwriting, shared with their permission, to try the learning on.
 // Built from examples/tests.json by deploy/build_web.py; without it this page isn't offered.
-import { $, openPhoto, pixels, python, show, site, siteFile, working } from "./core.js?v=bb268e07700c";
-import { addStyle } from "./handwriting.js?v=bb268e07700c";
-import * as ai from "./ai.js?v=bb268e07700c";
+import { $, openPhoto, pixels, python, show, site, siteFile, working } from "./core.js?v=8e881a66e3a9";
+import { addStyle } from "./handwriting.js?v=8e881a66e3a9";
+import * as ai from "./ai.js?v=8e881a66e3a9";
 
 const photos = site.tests ?? [];
 document.querySelector('#side a[href="#tests"]').hidden = !photos.length;

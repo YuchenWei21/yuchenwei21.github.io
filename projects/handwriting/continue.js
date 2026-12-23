@@ -1,7 +1,7 @@
 // "Continue a page": a photo of a half-written page, and the same page with more text on it.
-import { $, choice, download, openPhoto, pixels, python, release, setFile, show, site, siteFile, working } from "./core.js?v=bb268e07700c";
-import { fillMenu, onStyleChange } from "./handwriting.js?v=bb268e07700c";
-import * as ai from "./ai.js?v=bb268e07700c";
+import { $, choice, download, openPhoto, pixels, python, release, setFile, show, site, siteFile, working } from "./core.js?v=8e881a66e3a9";
+import { fillMenu, onStyleChange } from "./handwriting.js?v=8e881a66e3a9";
+import * as ai from "./ai.js?v=8e881a66e3a9";
 
 const page = $("start-page"), img = page.querySelector("img"), hand = $("start-hand");
 let before = null, after = null, end = null, moved = null, letter = 0.01, photo = null, model = "";

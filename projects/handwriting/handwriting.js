@@ -1,8 +1,8 @@
 // Which handwriting is used, learning a new one, and the ones the visitor saved.
 // A choice is a ready-made style's name, "mine" (just learned, not saved yet) or "saved:<id>".
-import { $, choice, openPhoto, pixels, python, setFile, show, site, working } from "./core.js?v=bb268e07700c";
-import * as store from "./saved.js?v=bb268e07700c";
-import * as ai from "./ai.js?v=bb268e07700c";
+import { $, choice, openPhoto, pixels, python, setFile, show, site, working } from "./core.js?v=8e881a66e3a9";
+import * as store from "./saved.js?v=8e881a66e3a9";
+import * as ai from "./ai.js?v=8e881a66e3a9";
 
 const LAST = "text-to-handwriting.last"; // the choice made last time, so a saved handwriting is ready next visit
 let current = site.styles[0].name;

@@ -1,6 +1,6 @@
 // "Explore all handwriting": a map of everybody the style space learned from. Any place on it is a handwriting.
-import { $, python, setFile, show, site, working } from "./core.js?v=bb268e07700c";
-import { addStyle, timesLearned } from "./handwriting.js?v=bb268e07700c";
+import { $, python, setFile, show, site, working } from "./core.js?v=8e881a66e3a9";
+import { addStyle, timesLearned } from "./handwriting.js?v=8e881a66e3a9";
 
 const NAME = "From the map";
 const canvas = $("map"), pen = canvas.getContext("2d");
