@@ -1,0 +1,10 @@
+The files in this folder are adapted from Wikipedia (https://en.wikipedia.org), from its
+season pages for the ATP Tour, the ATP Challenger Tour, the ITF Men's World Tennis Tour, the WTA
+Tour, the WTA 125 tournaments and the ITF Women's World Tennis Tour, and from the tournament
+pages those link to. Each tournament carries the title of its Wikipedia page.
+
+They are offered under the same licence as Wikipedia's text, the Creative Commons
+Attribution-ShareAlike 4.0 International licence: https://creativecommons.org/licenses/by-sa/4.0/
+
+countries.json is derived from Natural Earth (public domain). basemap.json is a map style for
+OpenFreeMap vector tiles (© OpenMapTiles, data from OpenStreetMap contributors).

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text to Handwriting</title>
+<meta name="description" content="Write pages and fill in worksheets in natural handwriting, in a ready-made style or your own.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 27l3-9L23 3l6 6-15 15z' fill='%231c2a78'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=bb268e07700c">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="bar">
+  <a class="brand" href="#home">Text to Handwriting</a>
+  <button type="button" id="menu" aria-expanded="false" aria-controls="side">Menu</button>
+</header>
+
+<nav id="side" aria-label="Main">
+  <a class="brand" href="#home"><img src="previews/title.png?v=bb268e07700c" alt="Text to Handwriting"></a>
+  <a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5M10 20v-6h4v6"/></svg><span>Home</span></a>
+  <h2>Handwriting</h2>
+  <a href="#handwriting"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c3-1 4-9 7-9s0 9 3 9 2-5 4-5 2 4 4 4M3 21h18"/></svg><span>Choose or learn one</span></a>
+  <a href="#explore"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg><span>Explore all handwriting</span></a>
+  <h2>Make</h2>
+  <a href="#assignment"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v3H8zM6 6H5v15h14V6h-1M8.5 13l2.5 2.5 4.5-5"/></svg><span>Complete an assignment</span></a>
+  <a href="#continue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5zM8 10h8M8 14h5M14 17l5-5"/></svg><span>Continue a page</span></a>
+  <a href="#write"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19l-4 1zM14 7l3 3"/></svg><span>Write a page</span></a>
+  <h2>Check</h2>
+  <a href="#made-here"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l5 5M8 11l2 2 4-4"/></svg><span>Was it made here?</span></a>
+  <a href="#tests" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 15h9"/></svg><span>Test photos</span></a>
+  <details class="ideas">
+    <summary>Ideas for using it</summary>
+    <a href="#uses-writing"><span>If writing is hard for you</span></a>
+    <a href="#uses-school"><span>School work</span></a>
+    <a href="#uses-letters"><span>Letters and cards</span></a>
+  </details>
+  <a class="who" id="who" href="#profile" title="Your profile: name, handwriting and pen"><img alt=""><span><b>Me</b><small></small></span><span class="who-edit" aria-hidden="true">›</span></a>
+</nav>
+
+<main id="main" tabindex="-1">
+
+<!-- ============================== home -->
+<section data-view="home">
+  <div class="hero">
+    <h1>Your words, in real handwriting</h1>
+    <p>Type anything, or bring a worksheet. It comes out written by hand, in a ready-made style or in your own handwriting.</p>
+    <div class="sheet demo">
+      <label for="demo-text">Try it: type a few words</label>
+      <input type="text" id="demo-text" maxlength="40" autocomplete="off">
+      <div class="ruled"><img id="demo" src="previews/demo.png?v=bb268e07700c" alt=""></div>
+      <p class="status bad" id="demo-status" role="status"></p>
+    </div>
+    <p class="actions"><a class="button main" href="#assignment">Complete an assignment</a> <a class="button" href="#write">Write a page</a></p>
+  </div>
+
+  <div class="feature">
+    <img src="previews/example.jpg?v=bb268e07700c" alt="A science worksheet with every answer filled in by hand in blue ink" width="850" height="791">
+    <div>
+      <h2>Hand it a worksheet</h2>
+      <p>Upload a PDF or a photo. The questions, blank lines and table boxes are found for you. Type the answers, or let an AI on your computer draft them, check them, and get the sheet back filled in by hand.</p>
+      <p><a href="#assignment">Complete an assignment</a></p>
+    </div>
+  </div>
+  <div class="feature">
+    <img src="previews/continue.jpg?v=bb268e07700c" alt="A half-written page on lined paper, carried on in the same handwriting and ink" width="850" height="560">
+    <div>
+      <h2>Carry on a page you started</h2>
+      <p>Take a photo of a page that stops halfway. New words go onto the same paper, in the same handwriting, ink and line spacing.</p>
+      <p><a href="#continue">Continue a page</a></p>
+    </div>
+  </div>
+  <div class="feature">
+    <img src="previews/page.jpg?v=bb268e07700c" alt="A thank-you letter written by hand on lined paper" width="850" height="517">
+    <div>
+      <h2>Write letters and notes</h2>
+      <p>Choose the pen, ink and paper. No two letters come out exactly the same, so a page doesn't look like a font.</p>
+      <p><a href="#write">Write a page</a></p>
+    </div>
+  </div>
+  <div class="feature">
+    <div class="styles-strip" id="strip"></div>
+    <div>
+      <h2>Make it your handwriting</h2>
+      <p>A photo of an old note is enough to learn how you write, including which letters you join. If you can still write, a two-page template gives the best result.</p>
+      <p><a href="#handwriting">Choose a handwriting</a></p>
+    </div>
+  </div>
+  <div class="feature" id="map-feature" hidden>
+    <img src="previews/map.png?v=bb268e07700c" alt="The same words in five handwritings from different places on the map" width="850" height="560">
+    <div>
+      <h2>Explore all handwriting</h2>
+      <p>A map made from thousands of real writers. Every place on it is a handwriting, also the places between two people. Move around, and use the one you like.</p>
+      <p><a href="#explore">Open the map</a></p>
+    </div>
+  </div>
+  <p class="private">Your text, photos and worksheets stay on your own device. This page has no server to send them to.</p>
+</section>
+
+<!-- ============================== assignment -->
+<section data-view="assignment" hidden>
+  <h1>Complete an assignment</h1>
+  <p>Upload a worksheet, fill in or check the answers, and get it back written by hand.</p>
+
+  <div class="card-box" id="pick">
+    <label class="field" for="sheet-file">Your worksheet</label>
+    <p class="hint" id="sheet-hint">A PDF (scans work too), or photos of the pages with all 4 corners showing. Up to 10 pages.</p>
+    <input type="file" id="sheet-file" accept=".pdf,application/pdf,image/*,.heic,.heif" multiple aria-describedby="sheet-hint">
+    <p>No worksheet at hand? <button type="button" class="link" id="try-example">Try the example</button></p>
+    <p class="status" id="sheet-status" role="status"></p>
+  </div>
+
+  <div id="work" hidden>
+    <div class="card-box" id="ai-box">
+      <h2>Draft the answers with AI</h2>
+      <div id="ai-ready" hidden>
+        <p id="ai-where">It runs on this computer, so the worksheet isn't sent anywhere. It takes up to a minute for each question.</p>
+        <p class="actions"><button type="button" id="ai-go">Draft the answers</button> <button type="button" id="ai-stop" hidden>Stop</button>
+        <label id="ai-pick" hidden>AI model <select id="ai-model"></select></label></p>
+      </div>
+      <div id="ai-missing" hidden>
+        <p>The AI isn't running on this computer, so please type the answers yourself. To have them drafted for you on this computer:</p>
+        <ol class="ai-steps"></ol>
+        <p><button type="button" id="ai-again">Look again</button></p>
+      </div>
+      <details id="ai-key-box">
+        <summary>Or use Claude, with your own Anthropic API key</summary>
+        <p>Claude answers on Anthropic's computers, so the pages of the worksheet are sent to Anthropic, and Anthropic charges
+          your account for each question. The key is saved only in this browser, and is sent only to Anthropic.</p>
+        <p class="actions"><label>API key <input type="password" id="ai-key" autocomplete="off" spellcheck="false" placeholder="sk-ant-…"></label>
+          <button type="button" id="ai-key-save">Use Claude</button> <button type="button" id="ai-key-forget" hidden>Forget the key</button></p>
+      </details>
+      <p class="status" id="ai-status" role="status"></p>
+    </div>
+
+    <div class="desk">
+      <div class="paper-side" id="paper-side">
+        <div class="tools">
+          <div class="switch small" role="radiogroup" aria-label="What to show" id="show-switch" hidden>
+            <label><input type="radio" name="show" value="spaces" checked><span>Spaces</span></label>
+            <label><input type="radio" name="show" value="written"><span>Written</span></label>
+          </div>
+          <button type="button" id="add-space">Add a space</button>
+          <div class="downloads" id="sheet-downloads"></div>
+        </div>
+        <p class="hint" id="drag-hint">Drag a space to move it, or its corner to resize it.</p>
+        <div id="sheets"></div>
+      </div>
+      <div class="answer-side" id="answers" aria-label="Answers"></div>
+    </div>
+
+    <div class="card-box finish">
+      <div data-hand></div>
+      <div class="options">
+        <label>Ink <select id="sheet-ink"><option value="blue">Blue</option><option value="black">Black</option></select></label>
+        <label>Pen width <select id="sheet-pen"></select></label>
+        <label>Writing size <input type="range" id="sheet-size" min="0.7" max="1.3" step="0.05" value="1"></label>
+      </div>
+      <p class="warn" id="unchecked" hidden></p>
+      <button type="button" class="big" id="fill">Write the answers by hand</button>
+      <p class="status" id="fill-status" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== continue -->
+<section data-view="continue" hidden>
+  <h1>Continue a page</h1>
+  <p>Photograph a page you started by hand. The writing carries on from the last word, on the same paper, with the same ink, spacing and handwriting.</p>
+  <div class="card-box">
+    <label class="field" for="start-file">Photo of your page</label>
+    <p class="hint" id="start-hint">Taken from above, with all 4 corners showing.</p>
+    <input type="file" id="start-file" accept="image/*,.heic,.heif" aria-describedby="start-hint">
+    <p>No page at hand? <button type="button" class="link" id="start-example">Try the example</button></p>
+    <p class="status" id="start-status" role="status"></p>
+  </div>
+  <div class="desk" id="start-work" hidden>
+    <div class="paper-side" id="start-side">
+      <div class="tools">
+        <div class="switch small" role="radiogroup" aria-label="What to show" id="start-switch" hidden>
+          <label><input type="radio" name="start-show" value="before" checked><span>Before</span></label>
+          <label><input type="radio" name="start-show" value="after"><span>After</span></label>
+        </div>
+        <div class="downloads" id="start-downloads"></div>
+      </div>
+      <p class="hint" id="start-tip">The orange mark shows where the writing goes on. Click anywhere on the page to move it.</p>
+      <div class="page" id="start-page"><img alt="Your page"><i class="here" id="start-here"></i></div>
+      <div id="start-more"></div>
+    </div>
+    <div>
+      <div class="card-box">
+        <label class="field" for="start-says">What does the page say?</label>
+        <p class="hint" id="says-hint">Exactly as written, including mistakes, and with a new line wherever the page starts one. This is how your letters are found.</p>
+        <textarea id="start-says" rows="6" aria-describedby="says-hint"></textarea>
+        <p class="actions" data-ai hidden><button type="button" id="start-read">Read it for me</button> <span class="hint">With the AI on this computer. Check it against the page.</span></p>
+      </div>
+      <div class="card-box">
+        <label class="field" for="start-text">How does it go on?</label>
+        <textarea id="start-text" rows="6"></textarea>
+        <div data-ai hidden>
+          <label class="field" for="start-idea">Or let the AI suggest something about</label>
+          <p class="actions"><input type="text" id="start-idea" placeholder="Anything (optional)"> <button type="button" id="start-suggest">Suggest</button></p>
+        </div>
+        <p class="status" id="start-ai-status" role="status"></p>
+      </div>
+      <div class="card-box finish">
+        <label class="field" for="start-hand">Handwriting</label>
+        <select id="start-hand"><option value="page">The handwriting on this page</option></select>
+        <label class="line"><input type="checkbox" id="start-newline"> Begin on a new line</label>
+        <label class="line"><input type="checkbox" id="start-clean" checked> Remove shadows from the photo</label>
+        <label class="line" id="start-consent-line"><input type="checkbox" id="start-consent"> This is my handwriting, or I have the writer's permission to use it.</label>
+        <button type="button" class="big" id="start-go">Carry on writing</button>
+        <p class="status" id="start-go-status" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== write -->
+<section data-view="write" hidden>
+  <h1>Write a page</h1>
+  <form id="form">
+    <div class="card-box"><div data-hand></div></div>
+    <div class="card-box">
+      <label class="field" for="text">Your text</label>
+      <textarea id="text" rows="8" aria-keyshortcuts="Control+Enter Meta+Enter"></textarea>
+      <p class="hint" id="count"></p>
+      <details>
+        <summary>Pen, paper and other options</summary>
+        <div class="options">
+          <label>Pen width <select id="pen"></select></label>
+          <label>Paper <select id="paper"><option value="lined">Lined</option><option value="blank">Blank</option></select></label>
+          <label>Ink <select id="ink"><option value="blue">Blue</option><option value="black">Black</option></select></label>
+          <label>Writing size <input type="range" id="size" min="24" max="48" value="34"></label>
+          <label title="0 = every letter identical, 1 = as varied as the writer's own handwriting, 1.5 = looser">How much letters vary (1 = like the writer) <input type="range" id="variation" min="0" max="1.5" step="0.1" value="1"></label>
+          <label title="Joined-up draws a stroke from one small letter to the next, in the writer's own pen">Letters <select id="joined"><option value="auto">Joined like the writer</option><option value="joined">Joined-up</option><option value="separate">Separate</option></select></label>
+          <label>Seed (repeats an earlier page) <input type="number" id="seed" min="0" placeholder="New every time"></label>
+        </div>
+        <label class="line" id="highlight-line" hidden><input type="checkbox" id="highlight"> Show in red the letters that weren't in my sample</label>
+      </details>
+    </div>
+    <button type="submit" class="big" id="write-it">Write it</button>
+    <p class="hint key-hint">Your text is kept in this browser while you type.<span class="keys"> Ctrl+Enter (⌘+Enter on a Mac) writes it.</span></p>
+    <p class="status" id="status" role="status"></p>
+  </form>
+  <section id="result" aria-label="Your handwritten page" hidden>
+    <div class="downloads" id="downloads"></div>
+    <div id="pages"></div>
+  </section>
+</section>
+
+<!-- ============================== handwriting -->
+<section data-view="handwriting" hidden>
+  <h1>Choose a handwriting</h1>
+  <p>Your choice is used for pages and for assignments.</p>
+  <div class="switch" role="radiogroup" aria-label="Kind of handwriting">
+    <label><input type="radio" name="source" value="preset" checked><span>Ready-made styles</span></label>
+    <label><input type="radio" name="source" value="mine"><span>My handwriting</span></label>
+  </div>
+  <div id="presets" class="cards" role="radiogroup" aria-label="Ready-made styles"></div>
+
+  <div id="mine" hidden>
+  <div id="saved-box" hidden>
+    <h2>Your saved handwriting</h2>
+    <p class="hint">Kept only in this browser, on this device. It isn't uploaded anywhere.</p>
+    <div id="saved" class="cards" role="radiogroup" aria-label="Your saved handwriting"></div>
+  </div>
+  <div class="card-box">
+    <h2 class="learn-title">Learn a handwriting</h2>
+    <fieldset>
+      <legend>What do you have?</legend>
+      <label class="line"><input type="radio" name="kind" value="photo" checked> A photo of something I wrote</label>
+      <label class="line"><input type="radio" name="kind" value="template"> The printed template, filled in</label>
+    </fieldset>
+    <div id="from-photo">
+      <label class="field" for="photo">Photo of your handwriting</label>
+      <input type="file" id="photo" accept="image/*,.heic,.heif">
+      <label class="field" for="photo-text">What does it say?</label>
+      <p class="hint" id="photo-text-hint">Type it exactly as written, including punctuation. Start a new line wherever the writing does: it helps to find your letters.</p>
+      <textarea id="photo-text" rows="4" aria-describedby="photo-text-hint"></textarea>
+      <p class="actions read-for-me" hidden><button type="button" id="photo-read">Read it for me</button>
+        <span class="hint">With the AI on this computer. Check what it wrote before you learn.</span></p>
+      <p class="status" id="photo-read-status" role="status"></p>
+      <label class="line"><input type="checkbox" id="more-letters" aria-describedby="more-letters-hint"> Learn more of my letters</label>
+      <p class="hint" id="more-letters-hint">For messy or joined-up writing: also uses words that matched less well. Some letters may
+        be wrong, so you'll be asked to check them.</p>
+    </div>
+    <div id="from-template" hidden>
+      <p>Print the template, fill it in with a dark pen, and take a photo of each page with all 4 corners showing.</p>
+      <p><a class="button" href="template.pdf" download>Download the template (PDF, 2 pages)</a></p>
+      <label class="field" for="template">Photos of the filled-in pages</label>
+      <p class="hint" id="template-hint">Page 1, and page 2 if you did it. Choose both at once.</p>
+      <input type="file" id="template" accept="image/*,.heic,.heif" multiple aria-describedby="template-hint">
+    </div>
+    <label class="line"><input type="checkbox" id="consent"> This is my handwriting, or I have the writer's permission to use it.</label>
+    <p><button type="button" id="learn">Learn my handwriting</button></p>
+    <p class="status" id="learn-status" role="status"></p>
+    <div id="learned" hidden>
+      <img id="learned-preview" alt="New text written in your handwriting">
+      <div id="summary"></div>
+      <details id="check" class="check">
+        <summary>Check your letters</summary>
+        <p class="hint">Each picture is a letter taken from your photo, under the letter it was learned as. Click any that
+          isn't that letter, then remove them. The ones with an orange edge came from words that matched less well.</p>
+        <div id="letters" class="letters"></div>
+        <p class="actions"><button type="button" id="remove-letters" disabled>Remove the marked letters</button></p>
+        <p class="status" id="letters-status" role="status"></p>
+      </details>
+      <div id="more" class="more" hidden>
+        <h2>Get even closer</h2>
+        <p>Some letters weren't in your sample, so the computer drew them to match yours. If you can, write these words by hand, take a photo, and add it:</p>
+        <p class="ask" id="ask"></p>
+        <p>Another old note helps too: then type what that one says.</p>
+        <label class="field" for="more-photo">Another photo</label>
+        <input type="file" id="more-photo" accept="image/*,.heic,.heif">
+        <label class="field" for="more-text">What does it say?</label>
+        <textarea id="more-text" rows="2"></textarea>
+        <p class="actions read-for-me" hidden><button type="button" id="more-read">Read it for me</button>
+          <span class="hint">With the AI on this computer. Check what it wrote.</span></p>
+        <p><button type="button" id="more-learn">Add it to my handwriting</button></p>
+        <p class="status" id="more-status" role="status"></p>
+      </div>
+      <div id="style-save" class="save-box">
+        <h2>Keep it for next time</h2>
+        <label class="field" for="save-name">Name</label>
+        <input type="text" id="save-name" maxlength="40" value="My handwriting" autocomplete="off">
+        <p class="actions"><button type="button" class="main" id="save-style">Save to my handwriting</button>
+          <a class="button" id="style-file" download="my_handwriting_style.zip">Download a copy</a></p>
+        <p class="hint">Saved in this browser only, and offered in the Handwriting menu on every page. Clearing your browsing
+          data deletes it, so download a copy to keep it safe. On a shared computer, delete it when you're done.</p>
+        <p class="status" id="save-status" role="status"></p>
+      </div>
+    </div>
+    <label class="field" for="style-load">Have a downloaded copy? Open it here</label>
+    <input type="file" id="style-load" accept=".zip">
+  </div>
+  </div>
+  <p class="actions" id="use-it"><a class="button" href="#assignment">Use it for an assignment</a> <a class="button" href="#write">Use it for a page</a></p>
+</section>
+
+<!-- ============================== profile -->
+<section data-view="profile" hidden>
+  <h1>Your profile</h1>
+  <p>Who is writing: the handwriting, the name to write where a worksheet asks for it, and the pen. Whatever you change on
+    any page is kept here for next time. Kept only in this browser, on this device.</p>
+  <div class="card-box" id="profiles-box" hidden>
+    <h2>Profiles on this device</h2>
+    <div id="profiles" class="profile-list" role="radiogroup" aria-label="Profiles"></div>
+  </div>
+  <div class="card-box profile-form">
+    <label class="field" for="profile-label">Profile name</label>
+    <p class="hint" id="profile-label-hint">Only shown on this site, to tell profiles apart.</p>
+    <input type="text" id="profile-label" maxlength="40" autocomplete="off" aria-describedby="profile-label-hint">
+    <label class="field" for="profile-name">Your name, as you write it on a worksheet</label>
+    <p class="hint" id="profile-name-hint">Written by hand where a worksheet asks for a Name, and the date where it asks for a Date. Leave it empty to skip.</p>
+    <input type="text" id="profile-name" maxlength="60" autocomplete="name" aria-describedby="profile-name-hint">
+    <label class="field" for="profile-hand">Handwriting</label>
+    <div class="hand profile-hand"><select id="profile-hand"></select><img id="profile-hand-img" alt=""></div>
+    <p class="hint"><a href="#handwriting">Learn your own handwriting</a>, then save it: it's offered here.</p>
+    <div class="options">
+      <label>Ink <select id="profile-ink"><option value="blue">Blue</option><option value="black">Black</option></select></label>
+      <label>Pen width <select id="profile-pen"></select></label>
+      <label>Writing size <input type="range" id="profile-size" min="0.7" max="1.3" step="0.05" value="1"></label>
+      <label>Letters <select id="profile-joined"><option value="auto">Joined like the writer</option><option value="joined">Joined-up</option><option value="separate">Separate</option></select></label>
+    </div>
+    <p class="actions"><button type="button" id="profile-add">Add another profile</button>
+      <button type="button" class="link" id="profile-delete" hidden>Delete this profile</button></p>
+    <p class="status" id="profile-status" role="status"></p>
+  </div>
+</section>
+
+<!-- ============================== made here -->
+<section data-view="made-here" hidden>
+  <h1>Was it made here?</h1>
+  <p>Pages written by this website carry a hidden mark: a secret pattern in how wide the gaps between words are. You can't see it, but this can find it, also in a photo of a printed page.</p>
+  <div class="card-box">
+    <label class="field" for="check-file">Photo or picture of the page</label>
+    <p class="hint" id="check-hint">All of the writing should be in it. It needs about 30 words; 80 or more is best.</p>
+    <input type="file" id="check-file" accept="image/*,.heic,.heif" aria-describedby="check-hint">
+    <p class="status" id="check-status" role="status"></p>
+    <div id="check-result" class="verdict" hidden><h2 id="check-verdict"></h2><p id="check-why"></p></div>
+  </div>
+  <h2>What this can and can't tell you</h2>
+  <ul>
+    <li>It only recognises pages from “Write a page” and “Continue a page” on this website. It can't recognise other programs, or tell whether an AI came up with the words.</li>
+    <li>If no mark is found, the page may still have been made here: worksheets and very short pages carry too little of it.</li>
+    <li>The mark is the same for everybody. It doesn't say who made a page, or when.</li>
+    <li>It's a clue, not proof. Please don't accuse anyone on the strength of this alone.</li>
+  </ul>
+</section>
+
+<!-- ============================== uses -->
+<section data-view="uses-writing" hidden>
+  <h1>If writing is hard for you</h1>
+  <p>This project started here: for people with an injury, a tremor, arthritis or a disability who still want their words to look handwritten, and to look like theirs.</p>
+  <ul>
+    <li>You don't need to write anything new. An old note, letter or card is enough to learn your handwriting.</li>
+    <li>You can dictate instead of typing: every text box works with your device's own dictation.</li>
+    <li>Save your style once and open it again next time.</li>
+  </ul>
+  <p class="actions"><a class="button main" href="#handwriting">Learn my handwriting</a></p>
+</section>
+<section data-view="uses-school" hidden>
+  <h1>School work</h1>
+  <p>Fill in worksheets that expect handwriting when holding a pen isn't practical, or turn typed notes into pages you'd enjoy reading again.</p>
+  <ul>
+    <li>Answers go on the blank lines, in the table boxes and in the space under each question.</li>
+    <li>Formulas work too: H₂O, 10⁻³, ×, √ and ⇌.</li>
+    <li>AI drafts are a starting point. They contain mistakes, so check every answer, and follow your school's rules about using AI.</li>
+  </ul>
+  <p class="actions"><a class="button main" href="#assignment">Complete an assignment</a></p>
+</section>
+<section data-view="uses-letters" hidden>
+  <h1>Letters and cards</h1>
+  <p>Thank-you notes, birthday cards and invitations feel more personal by hand. Write one text and get a page to print, with the pen and paper you like.</p>
+  <ul>
+    <li>Print on plain or lined paper, or on the inside of a card.</li>
+    <li>Press the button again for a new version: it's never written the same way twice.</li>
+  </ul>
+  <p class="actions"><a class="button main" href="#write">Write a page</a></p>
+</section>
+
+<!-- ============================== test photos -->
+<section data-view="tests" hidden>
+  <h1>Test photos</h1>
+  <p>Real handwriting from people who agreed to share it here, to see how well the website learns a handwriting from a photo.
+    Four are ordinary notes; one is the printed template, filled in. Nothing you do here changes your own handwriting.</p>
+  <div class="card-box">
+    <h2>Try them all</h2>
+    <div id="test-ai-ready" hidden>
+      <p>An AI on this computer can read each page first, so you can see whether its reading is good enough to learn from.</p>
+      <label class="line"><input type="checkbox" id="test-ai" checked> Read each page with the AI first, and learn from its reading</label>
+      <p id="test-pick" hidden><label>AI model <select id="test-model"></select></label></p>
+    </div>
+    <div id="test-ai-missing" hidden>
+      <p>To also test reading the pages with an AI on this computer (nothing is sent anywhere):</p>
+      <ol class="ai-steps"></ol>
+      <p><button type="button" id="test-ai-again">Look again</button></p>
+    </div>
+    <p><button type="button" class="main" id="test-all">Test all the photos</button></p>
+    <p class="status" id="test-all-status" role="status"></p>
+    <table id="test-table" class="test-table" hidden>
+      <thead><tr><th scope="col">Photo</th><th scope="col" id="test-ai-col">Letters the AI read right</th><th scope="col">Words matched</th>
+        <th scope="col">Own letters (a–z, A–Z, 0–9)</th><th scope="col">Time</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div id="test-cards"></div>
+</section>
+
+<!-- ============================== the map -->
+<section data-view="explore" hidden>
+  <h1>Explore all handwriting</h1>
+  <p id="no-map" class="planned">This copy of the website was built without the map.</p>
+  <div id="with-map" hidden>
+    <p>Every dot is a real person whose handwriting the computer has studied. People who write alike are close together, and between them are styles nobody has. Click or drag to try one.</p>
+    <div class="card-box">
+      <img id="map-line" class="map-line" alt="" hidden>
+      <label class="field" for="map-text">Text to try</label>
+      <input type="text" id="map-text" maxlength="40" placeholder="Hello, how are you?">
+      <canvas id="map" tabindex="0" role="application" aria-label="Map of handwriting. Use the arrow keys to move; hold Shift for bigger steps."></canvas>
+      <p class="hint">The numbers are the ready-made styles. <span class="quiet">Arrow keys work too.</span></p>
+      <p class="actions">
+        <button type="button" id="map-use">Use this handwriting</button>
+        <button type="button" id="map-random">Surprise me</button>
+        <button type="button" id="map-mine" hidden>Go to my handwriting</button>
+      </p>
+      <p class="status" id="map-status" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Please only imitate handwriting with the writer's permission, and never use this for official documents. Signatures aren't written here.</p>
+  <p>Ready-made styles are derived from NIST Special Database 19 (modified).</p>
+  <p>The joined-up handwriting reader and word list were made from <a href="https://goodnotes.com/gnhk">GNHK</a> by Alex W. C. Lee, Jonathan Chung and Marco Lee (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, adapted).</p>
+</footer>
+</main>
+<noscript>This page needs JavaScript to write.</noscript>
+<script type="application/json" id="site">{"version": "bb268e07700c", "styles": [{"name": "Style 1: very slanted, bold", "image": "previews/style_1.png"}, {"name": "Style 2: upright, medium, wide", "image": "previews/style_2.png"}, {"name": "Style 3: upright, medium", "image": "previews/style_3.png"}, {"name": "Style 4: upright, bold", "image": "previews/style_4.png"}, {"name": "Style 5: slanted, bold", "image": "previews/style_5.png"}, {"name": "Style 6: slanted, medium, tall, wide", "image": "previews/style_6.png"}], "pens": ["Style's own", "0.38 mm (extra fine)", "0.5 mm (fine)", "0.7 mm (medium)", "1.0 mm (bold)", "1.5 mm (marker)", "2.0 mm (thick marker)"], "maxChars": 6000, "example": "Dear Grandma,\nThank you so much for the birthday card and the lovely scarf! It has been very cold here, so I wear it almost every day. How are the tomatoes in your garden?\nLots of love, Sam", "demo": "Hello from my pen", "map": true, "tests": [], "pageSays": "Dear Aunt Rosa, thank you for the lovely week at the lake. The boat trip was the best part, and I still laugh when I think about the dog jumping into the water. We got home late on Sunday, just before the big storm. The garden was a mess the next day, but the old apple tree", "pageGoesOn": "is still standing. Dad says we should have plenty of fruit this year.\nWhen you visit in October, we can bake a pie together. I will save the best apples for you!"}</script>
+<script type="module" src="page.js?v=bb268e07700c"></script>
+</body>
+</html>

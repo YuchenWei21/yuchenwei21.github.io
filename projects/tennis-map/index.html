@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tennis World Map — Every pro tennis tournament on one map</title>
+  <meta name="description" content="A free interactive world map of professional tennis: every ATP and WTA tournament of the season, with Challenger, WTA 125 and ITF events, venues, champions, full draws and a week-by-week timeline.">
+  <meta name="theme-color" content="#0a1322">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tennis World Map">
+  <meta property="og:title" content="Tennis World Map — Every pro tennis tournament on one map">
+  <meta property="og:description" content="A free interactive world map of professional tennis: every ATP and WTA tournament of the season, with Challenger, WTA 125 and ITF events, venues, champions, full draws and a week-by-week timeline.">
+  <meta property="og:image" content="social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css?v=70903e47e9">
+  <link rel="stylesheet" href="css/app.css?v=70903e47e9">
+</head>
+<body class="mode-world booting">
+  <noscript><p style="position:fixed;inset:0;display:grid;place-items:center;margin:0;padding:24px;text-align:center;color:#e9eef7;font:15px sans-serif">Tennis World Map is an interactive map and needs JavaScript to run.</p></noscript>
+  <div id="map" role="application" aria-label="World map of professional tennis tournaments"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <aside id="sidebar" class="panel" aria-label="Tournaments"></aside>
+  <button id="sheet-toggle" type="button" aria-label="Show or hide the tournament list" aria-expanded="true"></button>
+
+  <nav id="continents" class="panel" aria-label="Continents"></nav>
+
+  <div id="hint" class="hint" role="status"></div>
+
+  <div id="tools">
+    <div id="basemap" class="panel seg" role="group" aria-label="Map style">
+      <button type="button" data-style="map" class="on">Map</button>
+      <button type="button" data-style="satellite">Satellite</button>
+    </div>
+    <div id="zoom" class="panel zoom" role="group" aria-label="Zoom">
+      <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+      <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+    </div>
+  </div>
+
+  <div id="legend" class="panel" aria-label="Legend"></div>
+  <div id="tip" class="tip" hidden></div>
+  <div id="bracket" class="bracket-overlay" hidden></div>
+  <div id="about" class="about-overlay" hidden></div>
+  <div id="fatal" class="fatal" hidden></div>
+
+  <script src="vendor/maplibre-gl.js?v=70903e47e9"></script>
+  <script type="module" src="js/app.js?v=70903e47e9"></script>
+</body>
+</html>

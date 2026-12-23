@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-tint="orange">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yuchen Wei</title>
+<meta name="description" content="Yuchen Wei: projects, research and playgrounds.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23ff4d1a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600&family=Funnel+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+try{const s=localStorage,r=document.documentElement;if(s.theme)r.dataset.theme=s.theme;if(s.tint)r.dataset.tint=s.tint}catch{}
+</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<canvas id="sparks" aria-hidden="true"></canvas>
+<div id="wipe" aria-hidden="true"></div>
+
+<header>
+  <a class="me" href="#top" data-name>Yuchen Wei</a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a><a href="#research">Research</a><a href="#playground">Playground</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <button id="tint" type="button"><i class="dot"></i><span>Orange</span></button>
+    <button id="buddyToggle" type="button" aria-pressed="true">Buddy on</button>
+    <button id="theme" type="button">Dark</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <canvas id="shape" role="img" aria-label="A rotating 3D shape made of dots. Push the dots with your cursor."></canvas>
+    <div class="intro">
+      <h1 data-name>Yuchen Wei</h1>
+      <p id="tagline"></p>
+    </div>
+    <div class="panel">
+      <div class="row">
+        <span>Shape</span>
+        <button id="pick" type="button" aria-expanded="false" aria-controls="shapes"><span id="shapeName"></span></button>
+        <div id="shapes" hidden>
+          <div class="shapesTop"><span id="shapeCount"></span><button id="allShapes" type="button">All</button><button id="onlyShape" type="button">Only this</button></div>
+          <div id="shapeList"></div>
+        </div>
+      </div>
+      <div class="row"><span>Integrity</span><output id="pct">0%</output><div class="meter"><i id="bar"></i></div></div>
+      <div class="row"><label for="count">Particles</label><input id="count" type="range" min="5000" max="300000" step="5000"><span id="bubble" aria-hidden="true"></span><output id="countOut"></output></div>
+    </div>
+  </section>
+
+  <section class="band" id="work">
+    <h2>Work</h2>
+    <ul id="workList"></ul>
+  </section>
+
+  <section class="band" id="research">
+    <h2>Research</h2>
+    <div id="papers"></div>
+  </section>
+
+  <section class="band" id="playground">
+    <h2>Playground</h2>
+    <div class="toys">
+      <article class="toy wide hot" data-toy="strings">
+        <canvas aria-label="A harp of strings"></canvas>
+        <footer><h3>Strings</h3><p>Sweep across to pluck them.</p><button data-act="strum" type="button">Strum</button><button data-act="sound" type="button" aria-pressed="false">Sound off</button></footer>
+      </article>
+      <article class="toy seven" data-toy="needles">
+        <canvas aria-label="A field of compass needles"></canvas>
+        <footer><h3>Needles</h3><p>They follow you. Click for a ripple.</p><button data-act="mode" type="button">Circle me</button></footer>
+      </article>
+      <article class="toy five drag" data-toy="marbles">
+        <canvas aria-label="A box of marbles"></canvas>
+        <footer><h3>Marbles</h3><p>Grab one and throw it.</p><button data-act="add" type="button">Add ten</button><button data-act="gravity" type="button">Gravity on</button></footer>
+      </article>
+      <article class="toy five drag" data-toy="orbits">
+        <canvas aria-label="Planets orbiting a star"></canvas>
+        <footer><h3>Orbits</h3><p>Drag and let go to launch a planet.</p><button data-act="clear" type="button">Clear</button></footer>
+      </article>
+      <article class="toy seven drag" data-toy="sand">
+        <canvas aria-label="Falling sand"></canvas>
+        <footer><h3>Sand</h3><p>Hold to pour.</p><button data-act="flip" type="button">Flip over</button><button data-act="clear" type="button">Clear</button></footer>
+      </article>
+      <article class="toy wide" data-toy="words">
+        <canvas aria-label="Your word, drawn in dots"></canvas>
+        <footer><h3>Words</h3><p>Write something, then knock it apart.</p><input id="word" type="text" maxlength="18" aria-label="Word to draw in dots" autocomplete="off" spellcheck="false"></footer>
+      </article>
+    </div>
+  </section>
+
+  <section class="band split" id="about">
+    <h2>About</h2>
+    <div id="aboutText"></div>
+  </section>
+
+  <section class="band" id="contact">
+    <h2>Contact</h2>
+    <ul id="links"></ul>
+  </section>
+</main>
+
+<footer class="end"><span data-name>Yuchen Wei</span><a href="#top">Back to top</a></footer>
+<button id="buddy" type="button" aria-label="Pet the buddy"><canvas width="104" height="96"></canvas></button>
+
+<script src="content.js"></script>
+<script src="js/site.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/playgrounds.js"></script>
+</body>
+</html>
